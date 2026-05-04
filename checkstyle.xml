@@ -1,0 +1,31 @@
+<?xml version="1.0"?>
+<!DOCTYPE module PUBLIC
+        "-//Checkstyle//DTD Checkstyle Configuration 1.3//EN"
+        "https://checkstyle.org/dtds/configuration_1_3.dtd">
+
+<module name="Checker">
+    <property name="charset" value="UTF-8"/>
+
+    <module name="TreeWalker">
+        <module name="ConstantName"/>
+        <module name="EmptyBlock">
+            <property name="option" value="STMT"/>
+        </module>
+        <module name="EqualsHashCode"/>
+        <module name="IllegalCatch"/>
+        <module name="InnerAssignment"/>
+        <module name="MagicNumber">
+            <property name="ignoreHashCodeMethod" value="true"/>
+            <property name="ignoreAnnotation" value="true"/>
+        </module>
+        <module name="MemberName"/>
+        <module name="MethodName"/>
+        <module name="NoFinalizer"/>
+        <module name="ParameterName"/>
+        <module name="SimplifyBooleanExpression"/>
+        <module name="SimplifyBooleanReturn"/>
+        <module name="UnusedImports"/>
+        <module name="LocalFinalVariableName"/>
+        <module name="PackageName"/>
+    </module>
+</module>

@@ -1,0 +1,175 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial,
+    'Noto Sans', sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol',
+    'Noto Color Emoji';
+  background-color: #f0f2f5;
+}
+
+.app-layout {
+  min-height: 100vh;
+}
+
+.ant-layout-header {
+  background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+  padding: 0 24px;
+  display: flex;
+  align-items: center;
+}
+
+.ant-layout-header .logo {
+  color: #e94560;
+  font-size: 20px;
+  font-weight: bold;
+  margin-right: 48px;
+}
+
+.ant-layout-sider {
+  background: linear-gradient(180deg, #1a1a2e 0%, #16213e 100%);
+}
+
+.ant-layout-sider .ant-menu {
+  background: transparent;
+  border-right: none;
+}
+
+.ant-layout-sider .ant-menu-item {
+  color: #a0a0a0;
+}
+
+.ant-layout-sider .ant-menu-item:hover,
+.ant-layout-sider .ant-menu-item-selected {
+  color: #e94560;
+  background: rgba(233, 69, 96, 0.1);
+}
+
+.ant-layout-content {
+  padding: 24px;
+  margin: 0;
+  background: #f0f2f5;
+}
+
+.page-card {
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+.stats-card {
+  text-align: center;
+  padding: 24px;
+  border-radius: 8px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+}
+
+.stats-card .ant-statistic-title {
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.stats-card .ant-statistic-content {
+  color: white;
+}
+
+.login-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+}
+
+.login-card {
+  width: 400px;
+  border-radius: 16px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+}
+
+.login-card .ant-card-head {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border-radius: 16px 16px 0 0;
+}
+
+.login-card .ant-card-head-title {
+  color: white;
+  text-align: center;
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.form-card {
+  margin-bottom: 24px;
+}
+
+.form-card .ant-card-head {
+  background: #fafafa;
+}
+
+.ql-container {
+  min-height: 300px;
+}
+
+.ql-editor {
+  min-height: 300px;
+}
+
+.calendar-cell {
+  height: 100%;
+  min-height: 100px;
+  padding: 4px;
+  cursor: pointer;
+}
+
+.calendar-cell:hover {
+  background: #f0f0f0;
+}
+
+.calendar-cell .session-indicator {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  padding: 2px 8px;
+  border-radius: 4px;
+  font-size: 12px;
+  margin-top: 4px;
+}
+
+.target-card {
+  margin-bottom: 16px;
+}
+
+.target-card .ant-card-head {
+  background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+  color: white;
+}
+
+.meteor-badge {
+  background: linear-gradient(135deg, #e94560 0%, #ff6b6b 100%);
+  color: white;
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-weight: bold;
+}
+
+.event-card {
+  margin-bottom: 16px;
+  border-left: 4px solid #667eea;
+}
+
+.event-card.meteor-shower {
+  border-left-color: #e94560;
+}
+
+.event-card.eclipse {
+  border-left-color: #ffd93d;
+}
+
+.chart-container {
+  background: white;
+  padding: 24px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
